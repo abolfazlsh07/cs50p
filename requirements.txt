@@ -1,0 +1,7 @@
+emoji
+fpdf2
+inflect
+Pillow
+pyfiglet
+requests
+tabulate
